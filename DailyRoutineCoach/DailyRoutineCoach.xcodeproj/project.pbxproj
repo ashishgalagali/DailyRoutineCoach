@@ -1,0 +1,381 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A00000010000000000000001 /* DailyRoutineCoachApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000110000000000000001 /* DailyRoutineCoachApp.swift */; };
+		A00000010000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000110000000000000002 /* ContentView.swift */; };
+		A00000010000000000000003 /* AppTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000110000000000000003 /* AppTab.swift */; };
+		A00000010000000000000004 /* Routine.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000110000000000000004 /* Routine.swift */; };
+		A00000010000000000000005 /* RoutineLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000110000000000000005 /* RoutineLog.swift */; };
+		A00000010000000000000006 /* DailyReflection.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000110000000000000006 /* DailyReflection.swift */; };
+		A00000010000000000000007 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000110000000000000007 /* NotificationService.swift */; };
+		A00000010000000000000008 /* CoachService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000110000000000000008 /* CoachService.swift */; };
+		A00000010000000000000009 /* StatsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000110000000000000009 /* StatsService.swift */; };
+		A0000001000000000000000A /* TodayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000011000000000000000A /* TodayView.swift */; };
+		A0000001000000000000000B /* RoutinesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000011000000000000000B /* RoutinesView.swift */; };
+		A0000001000000000000000C /* RoutineEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000011000000000000000C /* RoutineEditorView.swift */; };
+		A0000001000000000000000D /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000011000000000000000D /* StatsView.swift */; };
+		A0000001000000000000000E /* ReflectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000011000000000000000E /* ReflectionView.swift */; };
+		A0000001000000000000000F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A0000011000000000000000F /* Assets.xcassets */; };
+		A00000010000000000000010 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A00000110000000000000010 /* Preview Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A00000100000000000000001 /* DailyRoutineCoach.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DailyRoutineCoach.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A00000110000000000000001 /* DailyRoutineCoachApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyRoutineCoachApp.swift; sourceTree = "<group>"; };
+		A00000110000000000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A00000110000000000000003 /* AppTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTab.swift; sourceTree = "<group>"; };
+		A00000110000000000000004 /* Routine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Routine.swift; sourceTree = "<group>"; };
+		A00000110000000000000005 /* RoutineLog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoutineLog.swift; sourceTree = "<group>"; };
+		A00000110000000000000006 /* DailyReflection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyReflection.swift; sourceTree = "<group>"; };
+		A00000110000000000000007 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		A00000110000000000000008 /* CoachService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoachService.swift; sourceTree = "<group>"; };
+		A00000110000000000000009 /* StatsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsService.swift; sourceTree = "<group>"; };
+		A0000011000000000000000A /* TodayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayView.swift; sourceTree = "<group>"; };
+		A0000011000000000000000B /* RoutinesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoutinesView.swift; sourceTree = "<group>"; };
+		A0000011000000000000000C /* RoutineEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoutineEditorView.swift; sourceTree = "<group>"; };
+		A0000011000000000000000D /* StatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsView.swift; sourceTree = "<group>"; };
+		A0000011000000000000000E /* ReflectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReflectionView.swift; sourceTree = "<group>"; };
+		A0000011000000000000000F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A00000110000000000000010 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A00000200000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A00000300000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A00000300000000000000002 /* DailyRoutineCoach */,
+				A00000300000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A00000300000000000000002 /* DailyRoutineCoach */ = {
+			isa = PBXGroup;
+			children = (
+				A00000300000000000000004 /* App */,
+				A00000300000000000000005 /* Models */,
+				A00000300000000000000006 /* Services */,
+				A00000300000000000000007 /* Features */,
+				A00000300000000000000008 /* Resources */,
+			);
+			path = DailyRoutineCoach;
+			sourceTree = "<group>";
+		};
+		A00000300000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A00000100000000000000001 /* DailyRoutineCoach.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A00000300000000000000004 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				A00000110000000000000001 /* DailyRoutineCoachApp.swift */,
+				A00000110000000000000002 /* ContentView.swift */,
+				A00000110000000000000003 /* AppTab.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		A00000300000000000000005 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A00000110000000000000004 /* Routine.swift */,
+				A00000110000000000000005 /* RoutineLog.swift */,
+				A00000110000000000000006 /* DailyReflection.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A00000300000000000000006 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A00000110000000000000007 /* NotificationService.swift */,
+				A00000110000000000000008 /* CoachService.swift */,
+				A00000110000000000000009 /* StatsService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A00000300000000000000007 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				A00000300000000000000009 /* Today */,
+				A0000030000000000000000A /* Routines */,
+				A0000030000000000000000B /* Stats */,
+				A0000030000000000000000C /* Reflection */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		A00000300000000000000008 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A0000011000000000000000F /* Assets.xcassets */,
+				A0000030000000000000000D /* Preview Content */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		A00000300000000000000009 /* Today */ = {
+			isa = PBXGroup;
+			children = (
+				A0000011000000000000000A /* TodayView.swift */,
+			);
+			path = Today;
+			sourceTree = "<group>";
+		};
+		A0000030000000000000000A /* Routines */ = {
+			isa = PBXGroup;
+			children = (
+				A0000011000000000000000B /* RoutinesView.swift */,
+				A0000011000000000000000C /* RoutineEditorView.swift */,
+			);
+			path = Routines;
+			sourceTree = "<group>";
+		};
+		A0000030000000000000000B /* Stats */ = {
+			isa = PBXGroup;
+			children = (
+				A0000011000000000000000D /* StatsView.swift */,
+			);
+			path = Stats;
+			sourceTree = "<group>";
+		};
+		A0000030000000000000000C /* Reflection */ = {
+			isa = PBXGroup;
+			children = (
+				A0000011000000000000000E /* ReflectionView.swift */,
+			);
+			path = Reflection;
+			sourceTree = "<group>";
+		};
+		A0000030000000000000000D /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				A00000110000000000000010 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A00000400000000000000001 /* DailyRoutineCoach */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A00000600000000000000002 /* Build configuration list for PBXNativeTarget "DailyRoutineCoach" */;
+			buildPhases = (
+				A00000210000000000000001 /* Sources */,
+				A00000200000000000000001 /* Frameworks */,
+				A00000220000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DailyRoutineCoach;
+			productName = DailyRoutineCoach;
+			productReference = A00000100000000000000001 /* DailyRoutineCoach.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A00000500000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					A00000400000000000000001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = A00000600000000000000001 /* Build configuration list for PBXProject "DailyRoutineCoach" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A00000300000000000000001;
+			productRefGroup = A00000300000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A00000400000000000000001 /* DailyRoutineCoach */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A00000220000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A0000001000000000000000F /* Assets.xcassets in Resources */,
+				A00000010000000000000010 /* Preview Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A00000210000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00000010000000000000001 /* DailyRoutineCoachApp.swift in Sources */,
+				A00000010000000000000002 /* ContentView.swift in Sources */,
+				A00000010000000000000003 /* AppTab.swift in Sources */,
+				A00000010000000000000004 /* Routine.swift in Sources */,
+				A00000010000000000000005 /* RoutineLog.swift in Sources */,
+				A00000010000000000000006 /* DailyReflection.swift in Sources */,
+				A00000010000000000000007 /* NotificationService.swift in Sources */,
+				A00000010000000000000008 /* CoachService.swift in Sources */,
+				A00000010000000000000009 /* StatsService.swift in Sources */,
+				A0000001000000000000000A /* TodayView.swift in Sources */,
+				A0000001000000000000000B /* RoutinesView.swift in Sources */,
+				A0000001000000000000000C /* RoutineEditorView.swift in Sources */,
+				A0000001000000000000000D /* StatsView.swift in Sources */,
+				A0000001000000000000000E /* ReflectionView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A00000700000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Routine Coach";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ashish.routinecoach;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A00000700000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Routine Coach";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ashish.routinecoach;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		A00000700000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = SG66F9N6GG;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ashish.routinecoach;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A00000700000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = SG66F9N6GG;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ashish.routinecoach;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A00000600000000000000001 /* Build configuration list for PBXProject "DailyRoutineCoach" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00000700000000000000001 /* Debug */,
+				A00000700000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A00000600000000000000002 /* Build configuration list for PBXNativeTarget "DailyRoutineCoach" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00000700000000000000003 /* Debug */,
+				A00000700000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A00000500000000000000001 /* Project object */;
+}

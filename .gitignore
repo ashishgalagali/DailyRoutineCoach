@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+
+# Xcode user state
+*.xcuserstate
+xcuserdata/
+
+# Build products and local indexes
+DerivedData/
+.xcode/
+build/
+*.hmap
+*.ipa
+*.dSYM
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+
+# Local IDE settings
+.idea/
+
+# Provisioning/signing artifacts
+*.mobileprovision
+*.p12
+*.cer
+
